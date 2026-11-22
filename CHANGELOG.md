@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.2 (2026-11-22)
+
+- Rust dependencies updated to their newest compatible versions
+  (pulldown-cmark 0.13.6, smallvec 1.16.6, log 0.4.35; build tools cc,
+  syn and target-lexicon). PyO3 stays 0.30.1 and html5ever the vendored
+  0.40.1 with [servo/html5ever#800](https://github.com/servo/html5ever/pull/800),
+  both the newest releases. Output is unchanged.
+
 ## 0.4.1 (2026-10-30)
 
 - Deeply nested lists, definitions, paragraphs and emphasis are rendered in
