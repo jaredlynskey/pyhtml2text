@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.3 (2026-11-30)
+
+- Build tools updated (cc 1.12.0, find-msvc-tools 0.1.16) and CI on
+  setup-uv v10.4.0. Every runtime dependency was already the newest: PyO3
+  0.30.1, html5ever the vendored 0.40.1, pulldown-cmark 0.13.6, mimalloc
+  0.1.52. Output is unchanged.
+
 ## 0.4.2 (2026-11-22)
 
 - Rust dependencies updated to their newest compatible versions
