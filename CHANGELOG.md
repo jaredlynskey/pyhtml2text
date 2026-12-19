@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.4 (2026-12-19)
+
+- Cargo dependencies updated to their newest compatible versions: memchr
+  2.8.4, siphasher 1.0.5 and smallvec 1.16.7 in the wheels, and cc 1.15.0,
+  find-msvc-tools 0.1.18 and serde 1.0.230 at build time. CI is on setup-uv
+  v10.4.2. Every direct dependency was already the newest. Output is
+  unchanged.
+
 ## 0.4.3 (2026-11-30)
 
 - Build tools updated (cc 1.12.0, find-msvc-tools 0.1.16) and CI on
